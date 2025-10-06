@@ -1,0 +1,4 @@
+com\rakesh\SpringBootAppOnDockerApplication.class
+com\rakesh\Student.class
+com\rakesh\StudentController.class
+com\rakesh\StudentRepo.class
